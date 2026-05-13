@@ -1,0 +1,12 @@
+{
+  "name": "Ahmet Kutay Ural Smart CV",
+  "short_name": "Kutay Ural",
+  "icons": [
+    { "src": "/icon0.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0d0d15",
+  "background_color": "#0d0d15",
+  "display": "standalone"
+}
