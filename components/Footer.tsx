@@ -9,8 +9,8 @@ export function Footer() {
         <div className="flex flex-wrap gap-x-4 gap-y-2">
           <a className="font-bold hover:text-indigo-500" href="https://github.com/akutayural" target="_blank" rel="noreferrer">GitHub</a>
           <a className="font-bold hover:text-indigo-500" href="https://linkedin.com/in/akutayural" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a className="font-bold hover:text-indigo-500" href="https://medium.com/@akutayural" target="_blank" rel="noreferrer">Medium</a>
-          <a className="font-bold hover:text-indigo-500" href="https://dev.to/akutayural" target="_blank" rel="noreferrer">Dev.to</a>
+          <a className="font-bold hover:text-indigo-500" href="https://medium.com/@ahmetkutayural" target="_blank" rel="noreferrer">Medium</a>
+          <a className="font-bold hover:text-indigo-500" href="https://dev.to/kutay_ural_ef5c4bc5277aa6" target="_blank" rel="noreferrer">Dev.to</a>
           <a className="font-bold hover:text-indigo-500" href="mailto:ahmetkutayural@gmail.com">Email</a>
         </div>
       </div>
