@@ -202,7 +202,7 @@ export const projects: DetailItem[] = [
       'Designed the full-stack product using Next.js frontend, FastAPI backend, Qdrant vector search, and production-oriented AI orchestration.'
     ],
     tech: ['FastAPI', 'LangGraph', 'OpenAI API', 'Next.js', 'Qdrant', 'RAG', 'SSE', 'Google Calendar API', 'MCP'],
-    link: 'https://kutayural.com'
+    link: 'https://github.com/akutayural/kutay-smart-cv-backend'
   },
   {
     id: 'parttimejet',
