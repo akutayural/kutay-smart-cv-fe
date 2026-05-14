@@ -17,7 +17,7 @@ const prompts = [
   'Why is Kutay a strong backend engineer?',
   'Is Kutay suitable for Applied AI Engineer roles?',
   'Summarise his FinTech experience.',
-  'What has he built with FastAPI?',
+  'Can I schedule a meeting with him?',
   'Tell me about his open-source work.',
 ]
 

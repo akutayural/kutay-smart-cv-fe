@@ -84,9 +84,9 @@ export function Hero({
 
             <div className="mt-4 flex flex-wrap gap-2">
               {[
-                'What have you built with FastAPI?',
+                'Can I schedule a meeting with him?',
                 'Are you suitable for Applied AI roles?',
-                'What is your visa status?',
+                'What is his visa status?'
               ].map((question) => (
                 <button
                   key={question}
